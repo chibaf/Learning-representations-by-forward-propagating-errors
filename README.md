@@ -6,3 +6,6 @@ https://arxiv.org/abs/2308.09728
 
 · Blog of Ryoungwoo Jang  
 https://jryoungw.github.io
+
+date333cs/Backpropagation: Learning representations by back-propagating errors  
+https://github.com/date333cs/Backpropagation
